@@ -1,1 +1,1 @@
-python_qtile_desktop, installer
+python_i3wm_desktop, installer
