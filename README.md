@@ -1,1 +1,0 @@
-python_i3wm_desktop, installer
